@@ -1,0 +1,10 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "midas-delicacies:item/golden_goblet",
+    "tints": [
+      { "type": "minecraft:constant", "value": -1 },
+      { "type": "minecraft:potion", "default": -13083194 }
+    ]
+  }
+}

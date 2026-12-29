@@ -1,0 +1,16 @@
+{
+  "item.midas-delicacies.golden_bread_slice": "Golden Bread Slice",
+  "item.midas-delicacies.golden_sweet_berries": "Golden Sweet Berries",
+  "item.midas-delicacies.golden_baked_potato": "Golden Baked Potato",
+  "item.midas-delicacies.golden_steak": "Golden Steak",
+
+  "item.midas-delicacies.bread_slice": "Bread Slice",
+
+  "item.midas-delicacies.golden_goblet": "Golden Goblet",
+  "item.midas-delicacies.golden_goblet.effect.water": "Golden Goblet",
+  "item.midas-delicacies.empty_golden_goblet": "Golden Goblet",
+
+  "tooltip.midas-delicacies.empty": "Empty"
+
+
+}

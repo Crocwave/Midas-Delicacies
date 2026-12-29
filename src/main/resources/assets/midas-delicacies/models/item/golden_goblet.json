@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "midas-delicacies:item/golden_goblet",
+    "layer1": "midas-delicacies:item/golden_goblet_overlay"
+  }
+}
