@@ -9,10 +9,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(targets = "net.minecraft.world.inventory.BrewingStandMenu$PotionSlot")
 public class BrewingSlotMixin {
-    @Inject(method = "mayPlaceItem", at = @At("HEAD"), cancellable = true)
-    private static void allowGoblet(ItemStack stack, CallbackInfoReturnable<Boolean> cir) {
+    @Inject(method = "mayPlace", at = @At("HEAD"), cancellable = true)
+    private void allowGoblet(ItemStack stack, CallbackInfoReturnable<Boolean> cir) {
         if (stack.is(ModItems.GOLDEN_GOBLET)
-        || stack.is(ModItems.EMPTY_GOLDEN_GOBLET)) {
+                || stack.is(ModItems.EMPTY_GOLDEN_GOBLET)) {
             cir.setReturnValue(true);
         }
     }

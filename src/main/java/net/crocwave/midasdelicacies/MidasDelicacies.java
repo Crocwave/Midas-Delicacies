@@ -6,7 +6,7 @@ import net.crocwave.midasdelicacies.potion.ModPotions;
 import net.fabricmc.api.ModInitializer;
 
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
-import net.fabricmc.fabric.api.registry.FabricPotionBrewingBuilder;
+// import net.fabricmc.fabric.api.registry.FabricPotionBrewingBuilder;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
@@ -29,9 +29,9 @@ public class MidasDelicacies implements ModInitializer {
         ModItems.registerModItems();
         ModPotions.registerPotions();
 
-        FabricPotionBrewingBuilder.BUILD.register(builder -> {
-            builder.addContainer(ModItems.GOLDEN_GOBLET);
-        });
+        // FabricPotionBrewingBuilder.BUILD.register(builder -> {
+            // builder.addContainer(ModItems.GOLDEN_GOBLET);
+        // });
 
         UseItemCallback.EVENT.register((player, level, hand) -> {
             ItemStack food = player.getMainHandItem();
@@ -81,7 +81,7 @@ public class MidasDelicacies implements ModInitializer {
                 if (food.isEmpty()) {
                     player.setItemInHand(InteractionHand.MAIN_HAND, laced);
                 } else {
-                    player.getInventory().placeItemBackInInventory(laced);
+                    player.getInventory().add(laced);
                 }
             }
             return InteractionResult.SUCCESS;
