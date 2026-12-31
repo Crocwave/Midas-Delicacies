@@ -40,12 +40,12 @@ public class ModFoods {
 
     public static final Consumable GOLDEN_BREAD_SLICE_CONSUMABLE = Consumables.defaultFood()
             .consumeSeconds(1.6f).onConsume(new ApplyStatusEffectsConsumeEffect(List.of(
-                    new MobEffectInstance(MobEffects.SATURATION, 8))))
+                    new MobEffectInstance(MobEffects.HASTE, 80))))
             .build();
 
     public static final Consumable GOLDEN_SWEET_BERRIES_CONSUMABLE = Consumables.defaultFood()
             .consumeSeconds(1.6f).onConsume(new ApplyStatusEffectsConsumeEffect(List.of(
-                    new MobEffectInstance(MobEffects.INSTANT_HEALTH, 1))))
+                    new MobEffectInstance(MobEffects.REGENERATION, 80))))
             .build();
 
     public static final Consumable GOLDEN_BAKED_POTATO_CONSUMABLE = Consumables.defaultFood()

@@ -23,7 +23,18 @@ public class GoldenGobletItem extends PotionItem {
     }
     @Override
     public Component getName(ItemStack stack) {
-        return Component.translatable(this.getDescriptionId());
+        // return Component.translatable(this.getDescriptionId()); // DEPRECATED
+        PotionContents contents = stack.get(DataComponents.POTION_CONTENTS);
+        String key = this.getDescriptionId();
+
+        if (contents != null && contents.is(Potions.AWKWARD)) {
+            key += ".awkward";
+        } else if (contents != null && contents.is(Potions.THICK)) {
+            key += ".thick";
+        } else if (contents != null && contents.is(Potions.MUNDANE)) {
+            key += ".mundane";
+        }
+        return Component.translatable(key);
     }
     public static PotionContents balance(PotionContents contents) {
         List<MobEffectInstance> effects = new ArrayList<>();

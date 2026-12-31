@@ -67,7 +67,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .group("food")
                         .save(output);
 
-                shaped(RecipeCategory.FOOD, ModItems.BREAD_SLICE, 4)
+                shaped(RecipeCategory.FOOD, ModItems.BREAD_SLICE, 3)
                         .pattern("B")
                         .define('B', Items.BREAD)
                         .unlockedBy(getHasName(Items.BREAD), has(Items.BREAD))
