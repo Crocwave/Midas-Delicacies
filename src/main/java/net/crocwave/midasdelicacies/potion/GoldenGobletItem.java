@@ -88,6 +88,8 @@ public class GoldenGobletItem extends PotionItem {
                 seconds = 30;
             } else if (old.getEffect().equals(MobEffects.WIND_CHARGED)) {
                 seconds = 30;
+            } else if (old.getEffect().equals(MobEffects.FREEZING)) {
+                seconds = 10;
             }
 
             if (contents.potion().isPresent() && contents.potion().get().getRegisteredName().contains("long_")) {

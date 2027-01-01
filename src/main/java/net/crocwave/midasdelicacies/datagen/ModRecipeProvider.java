@@ -356,6 +356,16 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                             .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_wind_charged_potion");
                 }
 
+                for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.AWKWARD, Items.ICE_BALL, Potions.FREEZING)
+                            .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_freezing_potion");
+                }
+
+                for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.FREEZING, Items.REDSTONE, Potions.LONG_FREEZING)
+                            .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_long_freezing_potion");
+                }
+
             }
 
             ;
