@@ -157,7 +157,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
-                    BrewingRecipeBuilder.brewingMix(potion, Potions.REGENERATION, Items.GLOWSTONE, Potions.STRONG_REGENERATION)
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.REGENERATION, Items.GLOWSTONE_DUST, Potions.STRONG_REGENERATION)
                             .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_regeneration_potion");
                 }
 
@@ -172,7 +172,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
-                    BrewingRecipeBuilder.brewingMix(potion, Potions.SWIFTNESS, Items.GLOWSTONE, Potions.STRONG_SWIFTNESS)
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.SWIFTNESS, Items.GLOWSTONE_DUST, Potions.STRONG_SWIFTNESS)
                             .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_swiftness_potion");
                 }
 
@@ -192,7 +192,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
-                    BrewingRecipeBuilder.brewingMix(potion, Potions.HEALING, Items.GLOWSTONE, Potions.STRONG_HEALING)
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.HEALING, Items.GLOWSTONE_DUST, Potions.STRONG_HEALING)
                             .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_healing_potion");
                 }
 
@@ -217,7 +217,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
-                    BrewingRecipeBuilder.brewingMix(potion, Potions.STRENGTH, Items.GLOWSTONE, Potions.STRONG_STRENGTH)
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.STRENGTH, Items.GLOWSTONE_DUST, Potions.STRONG_STRENGTH)
                             .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_strength_potion");
                 }
 
@@ -232,7 +232,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
-                    BrewingRecipeBuilder.brewingMix(potion, Potions.LEAPING, Items.GLOWSTONE, Potions.STRONG_LEAPING)
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.LEAPING, Items.GLOWSTONE_DUST, Potions.STRONG_LEAPING)
                             .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_leaping_potion");
                 }
 
@@ -282,7 +282,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
-                    BrewingRecipeBuilder.brewingMix(potion, Potions.POISON, Items.GLOWSTONE, Potions.STRONG_POISON)
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.POISON, Items.GLOWSTONE_DUST, Potions.STRONG_POISON)
                             .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_poison_potion");
                 }
 
@@ -307,7 +307,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
-                    BrewingRecipeBuilder.brewingMix(potion, Potions.SLOWNESS, Items.GLOWSTONE, Potions.STRONG_SLOWNESS)
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.SLOWNESS, Items.GLOWSTONE_DUST, Potions.STRONG_SLOWNESS)
                             .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_slowness_potion");
                 }
 
@@ -322,8 +322,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
-                    BrewingRecipeBuilder.brewingMix(potion, Potions.HARMING, Items.GLOWSTONE, Potions.STRONG_HARMING)
-                            .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_harming_potion_glowstone");
+                    BrewingRecipeBuilder.brewingMix(potion, Potions.HARMING, Items.GLOWSTONE_DUST, Potions.STRONG_HARMING)
+                            .save(output, MidasDelicacies.MOD_ID + ":brewing/" + getItemName(potion) + "_strong_harming_potion_glowstone_dust");
                 }
 
                 for (Item potion : List.of(ModItems.GOLDEN_GOBLET)) {
